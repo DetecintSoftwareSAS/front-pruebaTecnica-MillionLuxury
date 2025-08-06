@@ -1,20 +1,45 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# Million Luxury - Prueba Técnica
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+## Descripción
+Aplicación web desarrollada en React + Vite para mostrar propiedades inmobiliarias, permitiendo filtrar por nombre, dirección y rango de precio. La información se obtiene desde una API externa.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+## Características
+- Listado de propiedades con filtros dinámicos.
+- Vista de detalle de cada propiedad.
+- Modal para ampliar la imagen de la propiedad.
+- Navegación entre pantallas usando React Router.
+- Diseño responsivo para dispositivos móviles y escritorio.
+- Uso de variables de entorno para la configuración de la API.
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+## Instalación
+1. Clona el repositorio o descarga el proyecto.
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+3. Configura la variable de entorno en el archivo `.env`:
+   ```env
+   VITE_API_BASE_URL=https://localhost:7198/api
+   ```
+4. Inicia la aplicación:
+   ```bash
+   npm run dev
+   ```
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+## Estructura principal
+- `src/components/PropertyList.jsx`: Vista principal con filtros y listado de propiedades.
+- `src/components/PropertyDetails.jsx`: Vista de detalle de la propiedad seleccionada.
+- `src/api/propertiesApi.js`: Lógica para consumir la API de propiedades.
+- `.env`: Configuración de la URL base de la API.
+
+## Dependencias principales
+- React
+- Vite
+- react-router-dom
+
+## Notas
+- La API debe estar corriendo y accesible en la URL configurada en `.env`.
+- El diseño es responsivo y se adapta a diferentes tamaños de pantalla.
+
+## Autor
+Desarrollado para la prueba técnica Million Luxury.
